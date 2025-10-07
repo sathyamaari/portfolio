@@ -1,0 +1,345 @@
+
+
+.name{
+    display: flex;
+    gap: 15px;
+    margin-left: 50px;
+    align-items: center;
+}
+.header{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+.ul-nav{
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    font-size: 25px;
+}
+.nav{
+    margin-right: 100px;
+}
+.content{
+    background-color: whitesmoke;
+    padding: 20px;
+    font-size: 30px;
+    padding-top: 100px;
+}
+.b1{
+    border-radius: 5px;
+    border: none;
+    padding: 20px;
+    width: 150px;
+    background-color: rgb(199, 61, 199);
+    color: aqua;
+}
+.b2{
+    border-radius: 5px;
+    border: none;
+    padding: 20px;
+    width: 150px;
+    border-color:  rgb(185, 213, 238);
+    margin-left: 20px;
+    color: rgb(199, 61, 199);
+background-color: bisque;
+}
+.abt{
+background-color:  whitesmoke;
+padding: 20px;
+font-size: 30px;
+padding-top: 100px;
+
+}
+.story{
+    background-color: whitesmoke;
+padding: 20px ;
+font-size: 30px;
+padding-top: 100px;
+}
+.btn{
+    border-radius: 5px;
+    border: none;
+    padding: 15px;
+    width:100px;
+    background-color: rgb(199, 61, 199);
+    color: aqua;
+    text-align: center;
+}
+
+.skills{
+    background-color: whitesmoke;
+    padding: 20px ;
+    font-size: 30px;
+    padding-top: 100px;
+    gap: 50px;
+}
+.html{
+    border-radius: 5px;
+    border: none;
+    padding: 20px;
+    
+    width: 150px;
+    background-color: rgb(119, 117, 114);
+    color: aqua;
+    margin-left: 20px;
+}
+.css{
+border-radius: 5px;
+    border: none;
+    padding: 20px;
+    width: 150px;
+    background-color: rgb(119, 117, 114);
+    color: aqua;
+    margin-left: 100px;
+}
+.react{
+    border-radius: 5px;
+    border: none;
+    padding: 20px;
+    width: 150px;
+    background-color: rgb(119, 117, 114);
+    color: aqua;
+    margin-left: 150px;
+
+}
+.javascript{
+    border-radius: 5px;
+    border: none;
+    padding: 20px;
+    width: 150px;
+    background-color: rgb(119, 117, 114);
+    color: aqua;
+    margin-left: 150px;
+}
+.icons{
+    background-color: rgb(231, 226, 226);
+    display: flex;
+    align-items: center;
+    margin-top: 70px;
+}
+.htmlicons{
+    background-color: white;
+    margin-left: 60px;
+    border: 1px solid black;
+    width: 150px;
+    height: 150px;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.cssicons{
+    background-color: white;
+    margin-left: 150px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+}
+.jsicons{
+    background-color: white;
+    margin-left: 130px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+}
+.reacticons{
+    background-color: white;
+    margin-left: 100px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+}
+.projects{
+    background-color: whitesmoke;
+    padding: 20px;
+    font-size: 30px;
+    padding-top: 100px;
+}
+.para{
+    width: 40%;
+}
+.empty1{
+    background-color: whitesmoke;
+    margin-right: 50%;
+    }
+.pro1{
+    background-color: whitesmoke;
+    padding: 20px ;
+    font-size: 30px;
+    padding-top: 100px;
+}
+.buttons1{
+    background-color:whitesmoke;
+    display: flex;
+}
+.button1{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    background-color:rgb(199, 61, 199);
+    color:aqua;
+}
+.button2{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    border-color: rgb(185, 213, 238);
+    margin-left:20px;
+    color:rgb(199, 61, 199);
+    background-color: bisque;
+}
+.empty2{
+    background-color: whitesmoke;
+    padding: 30px;
+margin-left: 50%;
+}
+.pro2{
+    background-color: whitesmoke;
+    padding: 20px ;
+    font-size: 30px;
+    padding-top: 100px;
+}
+.buttons2{
+    background-color: whitesmoke;
+    display: flex;
+}
+.button3{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    background-color:rgb(199, 61, 199);
+    color:aqua;
+}
+.button4{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    border-color: whitesmoke;
+    margin-left:20px;
+    color:rgb(199, 61, 199);
+    background-color: bisque;
+}
+.empty3{
+    background-color: whitesmoke;
+    padding: 30px;
+}
+.pro3{
+    background-color:whitesmoke;
+    padding: 20px ;
+    font-size: 30px;
+    padding-top: 100px;
+}
+.buttons3{
+    background-color: whitesmoke;
+    display: flex;
+}
+.button5{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    background-color:rgb(199, 61, 199);
+    color:aqua;
+}
+.button6{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    border-color: whitesmoke;
+    margin-left:20px;
+    color:rgb(199, 61, 199);
+    background-color: bisque;
+}
+.empty4{
+    background-color:whitesmoke;
+    padding: 30px;
+    margin-left: 50%;
+}
+.pro4{
+    background-color: whitesmoke;
+    padding: 20px ;
+    font-size: 30px;
+    padding-top: 100px;
+}
+.buttons4{
+    background-color:whitesmoke;
+    display: flex;
+}
+.button7{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    background-color:rgb(199, 61, 199);
+    color:aqua;
+}
+.button8{
+    border-radius:5px;
+    border:none;
+    padding:20px;
+    width:150px;
+    border-color: rgb(185, 213, 238);
+    margin-left:20px;
+    color:rgb(199, 61, 199);
+    background-color: bisque;
+}
+.cont{
+background-color: whitesmoke;
+padding: 20px ;
+font-size: 30px;
+padding-top: 100px;
+}
+.table{
+    background-color: antiquewhite;
+    width: 20%;
+    text-align: center;
+    border: 1px solid black;
+    box-shadow: 1px 1px 1px 3px black;
+    padding: 30px;
+    
+}
+.submit{
+    border-radius: 5px;
+    border: none;
+    padding: 20px;
+    width: 100px;
+    background-color: rgb(199, 61, 199);
+    color: aqua;
+    text-align: center;
+    margin-left: 3%;
+
+}
+.ul-footer{
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    color: white;
+margin-left: 20%;
+}
+.li-home{
+    margin-left: 50%;
+}
+
+.footer{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    gap: 60px;
+    padding-top: 100px;
+    margin-top: 70px;
+}
